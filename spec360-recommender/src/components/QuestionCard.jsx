@@ -1,0 +1,27 @@
+// eslint-disable-next-line no-unused-vars
+import { motion } from "framer-motion";
+
+export default function QuestionCard({ question, options, onAnswer }) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, x: 50 }}
+      animate={{ opacity: 1, x: 0 }}
+      exit={{ opacity: 0, x: -50 }}
+      className="bg-[#1c1c1c] p-8 rounded-2xl shadow-lg w-full max-w-xl"
+    >
+      <h2 className="text-xl font-semibold mb-6">{question}</h2>
+
+      <div className="space-y-4">
+        {options.map((option, index) => (
+          <button
+            key={index}
+            onClick={() => onAnswer(option)}
+            className="w-full bg-gray-800 hover:bg-[#E50914] transition-all py-3 rounded-lg"
+          >
+            {option}
+          </button>
+        ))}
+      </div>
+    </motion.div>
+  );
+}
