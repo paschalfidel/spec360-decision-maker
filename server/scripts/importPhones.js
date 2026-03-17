@@ -1,11 +1,9 @@
 /**
  * importPhones.js
- * One-time script to seed MongoDB from phones.json
- *
- * Usage:
- *   node scripts/importPhones.js
- *
- * Make sure MONGO_URI is set in your .env file first.
+ * Clears the phones collection and re-imports from data/phones.json
+ * 
+ * Usage:  node scripts/importPhones.js
+ * Alias:  npm run import
  */
 
 import mongoose from "mongoose";
@@ -18,7 +16,7 @@ import Phone from "../models/Phone.js";
 dotenv.config();
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const phones = JSON.parse(
+const phones    = JSON.parse(
   readFileSync(join(__dirname, "../data/phones.json"), "utf-8")
 );
 
@@ -27,12 +25,20 @@ const run = async () => {
     await mongoose.connect(process.env.MONGO_URI);
     console.log("✅ Connected to MongoDB");
 
-    // Clear existing phones to avoid duplicates on re-run
     await Phone.deleteMany({});
     console.log("🗑️  Cleared existing phones");
 
     const inserted = await Phone.insertMany(phones);
-    console.log(`✅ Imported ${inserted.length} phones successfully`);
+    console.log(`✅ Imported ${inserted.length} phones`);
+
+    // Quick sanity check
+    const foldable = await Phone.countDocuments({ isFoldable: true });
+    const cameras  = await Phone.aggregate([
+      { $group: { _id: "$cameraCount", count: { $sum: 1 } } },
+      { $sort: { _id: 1 } },
+    ]);
+    console.log(`📱 Foldable phones in DB: ${foldable}`);
+    console.log("📷 Camera count distribution:", cameras.map(c => `${c._id}cam: ${c.count}`).join(", "));
 
     process.exit(0);
   } catch (err) {

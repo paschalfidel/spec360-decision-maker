@@ -10,6 +10,8 @@
     "batteryScore": 1,
     "performanceScore": 1,
     "condition": "UK Used",
+    "cameraCount": 1,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -23,6 +25,8 @@
     "batteryScore": 2,
     "performanceScore": 1,
     "condition": "UK Used",
+    "cameraCount": 1,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -36,6 +40,8 @@
     "batteryScore": 2,
     "performanceScore": 2,
     "condition": "UK Used",
+    "cameraCount": 1,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -49,6 +55,8 @@
     "batteryScore": 3,
     "performanceScore": 2,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -62,6 +70,8 @@
     "batteryScore": 3,
     "performanceScore": 2,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -75,6 +85,8 @@
     "batteryScore": 3,
     "performanceScore": 2,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -88,6 +100,8 @@
     "batteryScore": 2,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 1,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -101,6 +115,8 @@
     "batteryScore": 3,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -114,6 +130,8 @@
     "batteryScore": 3,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -127,6 +145,8 @@
     "batteryScore": 3,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -140,6 +160,8 @@
     "batteryScore": 3,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -153,6 +175,8 @@
     "batteryScore": 3,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -166,6 +190,8 @@
     "batteryScore": 3,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -179,6 +205,8 @@
     "batteryScore": 4,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -192,6 +220,8 @@
     "batteryScore": 4,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -205,6 +235,8 @@
     "batteryScore": 4,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -218,6 +250,8 @@
     "batteryScore": 4,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -231,6 +265,8 @@
     "batteryScore": 4,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -244,6 +280,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -257,6 +295,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -270,6 +310,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -283,6 +325,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -296,6 +340,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -309,6 +355,8 @@
     "batteryScore": 6,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -322,6 +370,8 @@
     "batteryScore": 6,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -335,6 +385,8 @@
     "batteryScore": 6,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -348,6 +400,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -361,6 +415,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -374,6 +430,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -387,6 +445,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -400,6 +460,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -413,6 +475,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -426,6 +490,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -439,6 +505,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -452,6 +520,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -465,6 +535,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -478,6 +550,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -491,6 +565,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -504,6 +580,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -517,6 +595,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -530,6 +610,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -543,6 +625,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -556,6 +640,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -569,6 +655,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -582,6 +670,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -595,6 +685,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -608,6 +700,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -621,6 +715,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -634,6 +730,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -647,6 +745,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -660,6 +760,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -673,6 +775,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -686,6 +790,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -699,6 +805,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -712,6 +820,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -725,6 +835,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -738,6 +850,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -751,6 +865,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -764,6 +880,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -777,6 +895,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -790,6 +910,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -803,6 +925,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -816,6 +940,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -829,6 +955,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -842,6 +970,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -855,6 +985,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -868,6 +1000,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -881,6 +1015,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -894,6 +1030,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -907,6 +1045,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -920,6 +1060,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -933,6 +1075,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -946,6 +1090,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -959,6 +1105,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -972,6 +1120,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -985,6 +1135,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -998,6 +1150,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1011,6 +1165,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1024,6 +1180,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1037,6 +1195,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1050,6 +1210,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1063,6 +1225,8 @@
     "batteryScore": 5,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1076,6 +1240,8 @@
     "batteryScore": 5,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1089,6 +1255,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1102,6 +1270,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1115,6 +1285,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1128,6 +1300,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1141,6 +1315,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1154,6 +1330,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1167,6 +1345,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1180,6 +1360,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1193,6 +1375,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1206,6 +1390,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1219,6 +1405,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1232,6 +1420,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1245,6 +1435,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1258,6 +1450,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1271,6 +1465,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1284,6 +1480,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1297,6 +1495,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1310,6 +1510,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1323,6 +1525,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1336,6 +1540,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1349,6 +1555,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1362,6 +1570,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1375,6 +1585,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1388,6 +1600,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1401,6 +1615,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1414,6 +1630,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1427,6 +1645,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1440,6 +1660,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1453,6 +1675,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1466,6 +1690,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1479,6 +1705,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1492,6 +1720,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1505,6 +1735,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1518,6 +1750,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1531,6 +1765,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1544,6 +1780,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1557,6 +1795,8 @@
     "batteryScore": 9,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1570,6 +1810,8 @@
     "batteryScore": 9,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1583,6 +1825,8 @@
     "batteryScore": 9,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1596,6 +1840,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1609,6 +1855,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1622,6 +1870,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1635,6 +1885,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1648,6 +1900,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1661,6 +1915,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1674,6 +1930,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1687,6 +1945,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1700,6 +1960,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1713,6 +1975,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1726,6 +1990,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1739,6 +2005,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1752,6 +2020,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1765,6 +2035,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1778,6 +2050,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1791,6 +2065,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1804,6 +2080,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1817,6 +2095,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1830,6 +2110,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1843,6 +2125,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1856,6 +2140,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1869,6 +2155,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1882,6 +2170,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1895,6 +2185,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1908,6 +2200,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1921,6 +2215,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1934,6 +2230,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1947,6 +2245,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1960,6 +2260,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1973,6 +2275,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1986,6 +2290,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -1999,6 +2305,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2012,6 +2320,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2025,6 +2335,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2038,6 +2350,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2051,6 +2365,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2064,6 +2380,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2077,6 +2395,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2090,6 +2410,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2103,6 +2425,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2116,6 +2440,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2129,6 +2455,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2142,6 +2470,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2155,6 +2485,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2168,6 +2500,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2181,6 +2515,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2194,6 +2530,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2207,6 +2545,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2220,6 +2560,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2233,6 +2575,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2246,6 +2590,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2259,6 +2605,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2272,6 +2620,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2285,6 +2635,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2298,6 +2650,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2311,6 +2665,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2324,6 +2680,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2337,6 +2695,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2350,6 +2710,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2363,6 +2725,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2376,6 +2740,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2389,6 +2755,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "Brand New",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -2402,6 +2770,8 @@
     "batteryScore": 3,
     "performanceScore": 2,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2415,6 +2785,8 @@
     "batteryScore": 4,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2428,6 +2800,8 @@
     "batteryScore": 4,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2441,6 +2815,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2454,6 +2830,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2467,6 +2845,8 @@
     "batteryScore": 5,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2480,6 +2860,8 @@
     "batteryScore": 5,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2493,6 +2875,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2506,6 +2890,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2519,6 +2905,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2532,6 +2920,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2545,6 +2935,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2558,6 +2950,8 @@
     "batteryScore": 4,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2571,6 +2965,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2584,6 +2980,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2597,6 +2995,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2610,6 +3010,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2623,6 +3025,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2636,6 +3040,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2649,6 +3055,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2662,6 +3070,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2675,6 +3085,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2688,6 +3100,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2701,6 +3115,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2714,6 +3130,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2727,6 +3145,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2740,6 +3160,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2753,6 +3175,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2766,6 +3190,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2779,6 +3205,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2792,6 +3220,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2805,6 +3235,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2818,6 +3250,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2831,6 +3265,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2844,6 +3280,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2857,6 +3295,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2870,6 +3310,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2883,6 +3325,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2896,6 +3340,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2909,6 +3355,8 @@
     "batteryScore": 5,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2922,6 +3370,8 @@
     "batteryScore": 5,
     "performanceScore": 3,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2935,6 +3385,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2948,6 +3400,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2961,6 +3415,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2974,6 +3430,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -2987,6 +3445,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3000,6 +3460,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3013,6 +3475,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3026,6 +3490,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3039,6 +3505,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3052,6 +3520,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3065,6 +3535,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3078,6 +3550,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3091,6 +3565,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3104,6 +3580,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3117,6 +3595,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3130,6 +3610,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3143,6 +3625,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3156,6 +3640,8 @@
     "batteryScore": 5,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3169,6 +3655,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3182,6 +3670,8 @@
     "batteryScore": 6,
     "performanceScore": 4,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3195,6 +3685,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3208,6 +3700,8 @@
     "batteryScore": 6,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3221,6 +3715,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3234,6 +3730,8 @@
     "batteryScore": 7,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3247,6 +3745,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3260,6 +3760,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3273,6 +3775,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3286,6 +3790,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3299,6 +3805,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3312,6 +3820,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3325,6 +3835,8 @@
     "batteryScore": 8,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3338,6 +3850,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3351,6 +3865,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3364,6 +3880,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3377,6 +3895,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3390,6 +3910,8 @@
     "batteryScore": 9,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3403,6 +3925,8 @@
     "batteryScore": 9,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3416,6 +3940,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3429,6 +3955,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3442,6 +3970,8 @@
     "batteryScore": 7,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3455,6 +3985,8 @@
     "batteryScore": 8,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3468,6 +4000,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3481,6 +4015,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3494,6 +4030,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3507,6 +4045,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3520,6 +4060,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3533,6 +4075,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3546,6 +4090,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3559,6 +4105,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3572,6 +4120,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3585,6 +4135,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3598,6 +4150,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3611,6 +4165,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3624,6 +4180,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3637,6 +4195,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3650,6 +4210,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3663,6 +4225,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3676,6 +4240,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3689,6 +4255,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3702,6 +4270,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3715,6 +4285,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3728,6 +4300,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3741,6 +4315,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3754,6 +4330,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3767,6 +4345,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3780,6 +4360,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3793,6 +4375,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3806,6 +4390,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3819,6 +4405,8 @@
     "batteryScore": 7,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3832,6 +4420,8 @@
     "batteryScore": 7,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3845,6 +4435,8 @@
     "batteryScore": 7,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3858,6 +4450,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3871,6 +4465,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3884,6 +4480,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3897,6 +4495,8 @@
     "batteryScore": 7,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3910,6 +4510,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3923,6 +4525,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3936,6 +4540,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3949,6 +4555,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3962,6 +4570,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3975,6 +4585,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -3988,6 +4600,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4001,6 +4615,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4014,6 +4630,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4027,6 +4645,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4040,6 +4660,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4053,6 +4675,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4066,6 +4690,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4079,6 +4705,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4092,6 +4720,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4105,6 +4735,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4118,6 +4750,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4131,6 +4765,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4144,6 +4780,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4157,6 +4795,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4170,6 +4810,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4183,6 +4825,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4196,6 +4840,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4209,6 +4855,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4222,6 +4870,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4235,6 +4885,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4248,6 +4900,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4261,6 +4915,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4274,6 +4930,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4287,6 +4945,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4300,6 +4960,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4313,6 +4975,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4326,6 +4990,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4339,6 +5005,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4352,6 +5020,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4365,6 +5035,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4378,6 +5050,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4391,6 +5065,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4404,6 +5080,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4417,6 +5095,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4430,6 +5110,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4443,6 +5125,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4456,6 +5140,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4469,6 +5155,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4482,6 +5170,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4495,6 +5185,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4508,6 +5200,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4521,6 +5215,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4534,6 +5230,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4547,6 +5245,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4560,6 +5260,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4573,6 +5275,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4586,6 +5290,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4599,6 +5305,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4612,6 +5320,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4625,6 +5335,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4638,6 +5350,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4651,6 +5365,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4664,6 +5380,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4677,6 +5395,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4690,6 +5410,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4703,6 +5425,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4716,6 +5440,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4729,6 +5455,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4742,6 +5470,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4755,6 +5485,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4768,6 +5500,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4781,6 +5515,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4794,6 +5530,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4807,6 +5545,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4820,6 +5560,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4833,6 +5575,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4846,6 +5590,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4859,6 +5605,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4872,6 +5620,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4885,6 +5635,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4898,6 +5650,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4911,6 +5665,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4924,6 +5680,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4937,6 +5695,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4950,6 +5710,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4963,6 +5725,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4976,6 +5740,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -4989,6 +5755,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5002,6 +5770,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5015,6 +5785,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5028,6 +5800,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5041,6 +5815,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5054,6 +5830,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5067,6 +5845,8 @@
     "batteryScore": 10,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5080,6 +5860,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5093,6 +5875,8 @@
     "batteryScore": 5,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5106,6 +5890,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5119,6 +5905,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5132,6 +5920,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5145,6 +5935,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5158,6 +5950,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5171,6 +5965,8 @@
     "batteryScore": 6,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5184,6 +5980,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5197,6 +5995,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5210,6 +6010,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5223,6 +6025,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5236,6 +6040,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5249,6 +6055,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5262,6 +6070,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5275,6 +6085,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5288,6 +6100,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5301,6 +6115,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5314,6 +6130,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 4,
+    "isFoldable": false,
     "isAvailable": true
   },
   {
@@ -5327,6 +6145,8 @@
     "batteryScore": 4,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5340,6 +6160,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5353,6 +6175,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5366,6 +6190,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5379,6 +6205,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5392,6 +6220,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5405,6 +6235,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5418,6 +6250,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5431,6 +6265,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5444,6 +6280,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5457,6 +6295,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5470,6 +6310,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5483,6 +6325,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5496,6 +6340,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5509,6 +6355,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5522,6 +6370,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5535,6 +6385,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5548,6 +6400,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5561,6 +6415,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 2,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5574,6 +6430,8 @@
     "batteryScore": 4,
     "performanceScore": 5,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5587,6 +6445,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5600,6 +6460,8 @@
     "batteryScore": 5,
     "performanceScore": 6,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5613,6 +6475,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5626,6 +6490,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5639,6 +6505,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5652,6 +6520,8 @@
     "batteryScore": 6,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5665,6 +6535,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5678,6 +6550,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5691,6 +6565,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5704,6 +6580,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5717,6 +6595,8 @@
     "batteryScore": 7,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5730,6 +6610,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5743,6 +6625,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5756,6 +6640,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5769,6 +6655,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5782,6 +6670,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5795,6 +6685,8 @@
     "batteryScore": 8,
     "performanceScore": 8,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5808,6 +6700,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5821,6 +6715,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5834,6 +6730,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5847,6 +6745,8 @@
     "batteryScore": 8,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5860,6 +6760,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5873,6 +6775,8 @@
     "batteryScore": 9,
     "performanceScore": 9,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5886,6 +6790,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5899,6 +6805,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5912,6 +6820,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5925,6 +6835,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5938,6 +6850,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5951,6 +6865,8 @@
     "batteryScore": 9,
     "performanceScore": 10,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": true,
     "isAvailable": true
   },
   {
@@ -5964,6 +6880,8 @@
     "batteryScore": 9,
     "performanceScore": 7,
     "condition": "UK Used",
+    "cameraCount": 3,
+    "isFoldable": false,
     "isAvailable": true
   }
 ]
