@@ -2,12 +2,31 @@ export const questions = [
   {
     id: "budget",
     question: "What is your budget?",
-    options: ["Below ₦300k", "₦300k - ₦700k", "Above ₦700k"]
+    options: [
+      "Below ₦200k",
+      "₦200k - ₦500k",
+      "₦500k - ₦800k",
+      "₦800k - ₦1.1M",
+      "₦1.1M - ₦1.4M",
+      "₦1.4M - ₦1.7M",
+      "₦1.7M - ₦2M",
+      "Above ₦2M"
+    ]
   },
   {
     id: "os",
     question: "Preferred Operating System?",
     options: ["iOS", "Android", "No Preference"]
+  },
+  {
+    id: "formFactor",
+    question: "What phone style do you prefer?",
+    options: ["Standard (Regular)", "Foldable / Flip", "No Preference"]
+  },
+  {
+    id: "cameraSetup",
+    question: "How many rear cameras do you need?",
+    options: ["Single (1 camera)", "Dual (2 cameras)", "Triple (3 cameras)", "No Preference"]
   },
   {
     id: "camera",
@@ -27,12 +46,7 @@ export const questions = [
   {
     id: "storage",
     question: "How much storage do you need?",
-    options: ["128GB is fine", "256GB+", "512GB+"]
-  },
-  {
-    id: "formFactor",
-    question: "Any preference on phone form factor?",
-    options: ["Standard", "Foldable / Flip", "No Preference"]
+    options: ["64GB is fine", "128GB", "256GB", "512GB", "1TB+"]
   },
   {
     id: "condition",
