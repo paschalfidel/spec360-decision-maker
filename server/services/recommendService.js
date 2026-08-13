@@ -44,9 +44,23 @@ const storageRank  = (s) => {
 
 const scorePhone = (phone, answers, preferredStorageRank, preferredCondition) => {
   let score = 0;
-  if (answers.camera  === "Yes") score += phone.cameraScore      * 1.5;
-  if (answers.gaming  === "Yes") score += phone.gamingScore       * 1.5;
-  if (answers.battery === "Yes") score += phone.batteryScore;
+
+  // Camera quality — accept both new and legacy answer strings
+  const cameraImportant = ["Yes", "Yes — it's very important"].includes(answers.camera);
+  if (cameraImportant) score += phone.cameraScore * 1.5;
+
+  // Gaming
+  if (answers.gaming === "Yes") score += phone.gamingScore * 1.5;
+
+  // Battery — accept both answer strings
+  const batteryImportant = ["Yes", "Critical — I hate charging often"].includes(answers.battery);
+  if (batteryImportant) score += phone.batteryScore;
+
+  // Usage-based boost (new question)
+  if (answers.usage === "Photography")     score += phone.cameraScore * 1.2;
+  if (answers.usage === "Gaming")          score += phone.gamingScore * 1.2 + phone.performanceScore * 0.5;
+  if (answers.usage === "Business / Work") score += phone.performanceScore * 1.0;
+  if (answers.usage === "Everyday Use")    score += phone.batteryScore * 0.5 + phone.performanceScore * 0.3;
 
   const phoneStorageRank = storageRank(phone.storage);
   if (phoneStorageRank === preferredStorageRank)    score += 4;
@@ -95,7 +109,7 @@ const queryFoldables = async (priceFilter, osFilter) => {
 
 // ── Main export ───────────────────────────────────────────────────────────
 export const recommendPhones = async (answers) => {
-  const { budget, os, storage, formFactor, condition, cameraSetup } = answers;
+  const { budget, os, storage, formFactor, condition, cameraSetup, usage } = answers;
 
   const range             = BUDGET_RANGES[budget] ?? BUDGET_RANGES["₦200k - ₦500k"];
   const wantsFoldable     = formFactor === "Foldable / Flip";

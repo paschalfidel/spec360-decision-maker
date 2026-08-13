@@ -12,26 +12,25 @@ router.post("/", async (req, res) => {
       return res.status(400).json({ error: "Missing required field: budget" });
     }
 
-    const {
-      phones,
-      noFoldableInBudget,
-      cameraUnavailable,
-      availableCameras,
-      recommendedMessage,
-    } = await recommendPhones(answers);
+    const result = await recommendPhones(answers);
 
+    // Save decision to database
     const decision = await Decision.create({
       answers,
-      recommendations: phones.map((p) => p._id),
+      recommendations: result.phones.map((p) => p._id),
     });
 
+    // Return response with all necessary flags
     return res.json({
-      recommendations:    phones,
-      decisionId:         decision._id,
-      noFoldableInBudget,
-      cameraUnavailable,
-      availableCameras,
-      recommendedMessage,
+      recommendations: result.phones,
+      decisionId: decision._id,
+      noFoldableInBudget: result.noFoldableInBudget || false,
+      cameraUnavailable: result.cameraUnavailable || false,
+      availableCameras: result.availableCameras || "",
+      noPhonesInBudget: result.noPhonesInBudget || false,
+      closestPrice: result.closestPrice || null,
+      budgetRange: result.budgetRange || answers.budget,
+      recommendedMessage: result.message || "",
     });
   } catch (err) {
     console.error("Recommendation error:", err);

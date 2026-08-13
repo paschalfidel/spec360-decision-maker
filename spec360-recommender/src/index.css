@@ -1,21 +1,75 @@
 @import "tailwindcss";
 
-/* Custom theme variables using CSS-first configuration */
 @theme {
-  --color-dark: #0f0f0f;
+  --color-dark:   #0a0a0a;
+  --color-card:   #141414;
+  --color-card2:  #1a1a1a;
   --color-accent: #e50914;
-  --font-family-sans: Inter, Poppins, system-ui, sans-serif;
+  --color-accent-hover: #c4070f;
+  --font-family-sans: "Inter", "Poppins", system-ui, sans-serif;
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
+  html { scroll-behavior: smooth; }
+
   body {
-    background-color: var(--color-dark);
+    background-color: #0a0a0a;
     color: #e5e7eb;
     font-family: var(--font-family-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Focus ring — WCAG 2.1 AA */
+  *:focus-visible {
+    outline: 2px solid #e50914;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* Respect reduced-motion preference — WCAG 2.3.3 */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Shimmer skeleton for loading states */
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      #1a1a1a 25%,
+      #252525 50%,
+      #1a1a1a 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 0.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skeleton { animation: none; background: #1a1a1a; }
+  }
+
+  @keyframes shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  /* Glass card effect */
+  .glass {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  /* Score bar fill animation */
+  .score-bar {
+    transition: width 0.8s cubic-bezier(0.4,0,0.2,1);
   }
 }

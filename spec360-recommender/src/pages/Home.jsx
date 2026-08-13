@@ -1,85 +1,156 @@
-// eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import { ChevronRight, Smartphone, Camera, Zap, Battery } from "lucide-react";
+import { ChevronRight, Shield, Zap, SlidersHorizontal, RefreshCw } from "lucide-react";
+import logo from "../assets/spec360-logo.PNG";
+
+const stats = [
+  { value: "459",  label: "Phones in catalog" },
+  { value: "8",    label: "Budget tiers" },
+  { value: "2",    label: "Top picks per result" },
+  { value: "<2m",  label: "Quiz duration" },
+];
 
 const features = [
-  { icon: Smartphone, label: "Budget-aware recommendations" },
-  { icon: Camera,     label: "Filter by camera count & quality" },
-  { icon: Zap,        label: "iOS, Android & foldable options" },
-  { icon: Battery,    label: "Battery, gaming & storage scoring" },
+  {
+    icon: SlidersHorizontal,
+    title: "Precision Matching",
+    body: "8 budget tiers, OS, style, camera count, storage, battery & condition — all scored together.",
+  },
+  {
+    icon: Zap,
+    title: "Always Current",
+    body: "Live catalog of 459 phones — iPhone SE to Galaxy Fold — updated with current Naira prices.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Randomised Results",
+    body: "Results are drawn from the top-scoring pool so every session feels fresh and personalised.",
+  },
+  {
+    icon: Shield,
+    title: "No Bias",
+    body: "Budget is a hard gate — no high-end phone can creep into a low-budget result.",
+  },
 ];
+
+const container = {
+  hidden: {},
+  show:   { transition: { staggerChildren: 0.08 } },
+};
+const item = {
+  hidden: { opacity: 0, y: 16 },
+  show:   { opacity: 1,  y: 0, transition: { duration: 0.4, ease: "easeOut" } },
+};
 
 export default function Home() {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-[#0f0f0f] text-white flex flex-col items-center justify-center text-center px-6 relative overflow-hidden pt-20">
+    <main
+      className="min-h-screen bg-[#0a0a0a] text-white flex flex-col items-center justify-center
+                 text-center px-5 py-20 pt-24 relative overflow-hidden"
+    >
+      {/* Ambient glows */}
+      <div aria-hidden className="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[400px]
+                                   bg-[#E50914]/6 rounded-full blur-[120px] pointer-events-none" />
+      <div aria-hidden className="absolute bottom-0 right-0 w-[300px] h-[300px]
+                                   bg-[#E50914]/4 rounded-full blur-[100px] pointer-events-none" />
 
-      {/* Ambient glow */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#E50914]/5 rounded-full blur-3xl pointer-events-none" />
-
-      {/* Icon */}
+      {/* Hero */}
       <motion.div
-        initial={{ opacity: 0, scale: 0.8 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.5 }}
-        className="mb-6 bg-[#E50914]/10 border border-[#E50914]/20 p-4 rounded-2xl"
+        variants={container} initial="hidden" animate="show"
+        className="flex flex-col items-center"
       >
-        <Smartphone size={36} className="text-[#E50914]" />
+        {/* Logo */}
+        <motion.div variants={item} className="mb-4">
+          <img
+            src={logo}
+            alt="Spec360"
+            className="h-20 w-20 object-contain drop-shadow-2xl"
+          />
+        </motion.div>
+
+        {/* Pill badge */}
+        <motion.div variants={item}
+          className="mb-5 flex items-center gap-1.5 bg-[#E50914]/10 border border-[#E50914]/20
+                     text-[#E50914] text-xs font-semibold px-3.5 py-1.5 rounded-full"
+        >
+          <span className="w-1.5 h-1.5 rounded-full bg-[#E50914] animate-pulse" aria-hidden />
+          Live catalog · 459 phones
+        </motion.div>
+
+        {/* Headline */}
+        <motion.h1 variants={item}
+          className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.1]"
+        >
+          Find Your<br />
+          <span className="text-[#E50914]">Perfect Phone</span>
+        </motion.h1>
+
+        <motion.p variants={item}
+          className="mt-4 text-gray-400 max-w-md text-base md:text-lg leading-relaxed"
+        >
+          Answer 9 quick questions. Get 2 phones matched precisely to your budget, lifestyle and preferences.
+        </motion.p>
+
+        {/* CTA */}
+        <motion.button
+          variants={item}
+          whileHover={{ scale: 1.04 }}
+          whileTap={{ scale: 0.96 }}
+          onClick={() => navigate("/quiz")}
+          aria-label="Start the phone recommendation quiz"
+          className="mt-8 bg-[#E50914] hover:bg-[#c4070f] transition-colors px-8 py-4
+                     rounded-full font-bold text-base shadow-lg shadow-[#E50914]/20
+                     flex items-center gap-2 focus-visible:outline-none
+                     focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2
+                     focus-visible:ring-offset-[#0a0a0a]"
+        >
+          Start Decision Quiz
+          <ChevronRight size={18} aria-hidden />
+        </motion.button>
+
+        <motion.p variants={item} className="mt-3 text-xs text-gray-600">
+          No signup · No ads · Takes under 2 minutes
+        </motion.p>
       </motion.div>
 
-      {/* Title */}
-      <motion.h1
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.1, duration: 0.5 }}
-        className="text-4xl md:text-6xl font-bold tracking-tight"
+      {/* Stats row */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.45, duration: 0.5 }}
+        className="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-xl"
       >
-        Spec<span className="text-[#E50914]">360</span>
-      </motion.h1>
-
-      <motion.p
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.2, duration: 0.5 }}
-        className="mt-3 text-gray-400 max-w-md text-lg"
-      >
-        Answer a few smart questions and we'll find the perfect phone for your budget and lifestyle.
-      </motion.p>
-
-      {/* Feature list */}
-      <motion.ul
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.3, duration: 0.5 }}
-        className="mt-8 space-y-3 text-left"
-      >
-        {features.map(({ icon: Icon, label }) => (
-          <li key={label} className="flex items-center gap-3 text-sm text-gray-400">
-            <span className="bg-[#E50914]/10 border border-[#E50914]/20 p-1.5 rounded-lg">
-              <Icon size={14} className="text-[#E50914]" />
-            </span>
-            {label}
-          </li>
+        {stats.map(({ value, label }) => (
+          <div key={label}
+            className="bg-white/[0.03] border border-white/[0.06] rounded-xl px-4 py-3 text-center"
+          >
+            <p className="text-xl font-bold text-white">{value}</p>
+            <p className="text-xs text-gray-500 mt-0.5">{label}</p>
+          </div>
         ))}
-      </motion.ul>
+      </motion.div>
 
-      {/* CTA */}
-      <motion.button
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.4, duration: 0.4 }}
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
-        onClick={() => navigate("/quiz")}
-        className="mt-10 bg-[#E50914] hover:bg-red-700 transition-colors px-10 py-4 rounded-full font-semibold text-lg shadow-lg shadow-red-900/30 flex items-center gap-2"
+      {/* Feature cards */}
+      <motion.div
+        initial={{ opacity: 0 }} animate={{ opacity: 1 }}
+        transition={{ delay: 0.6, duration: 0.5 }}
+        className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-3 w-full max-w-xl text-left"
       >
-        Start Decision
-        <ChevronRight size={18} />
-      </motion.button>
-
-      <p className="mt-4 text-xs text-gray-600">Takes less than 2 minutes · 459 phones in catalog</p>
-    </div>
+        {features.map(({ icon: Icon, title, body }) => (
+          <div key={title}
+            className="bg-white/[0.02] border border-white/[0.05] rounded-xl p-4 flex gap-3"
+          >
+            <span className="shrink-0 bg-[#E50914]/10 border border-[#E50914]/15 p-2 rounded-lg h-fit">
+              <Icon size={15} className="text-[#E50914]" aria-hidden />
+            </span>
+            <div>
+              <p className="text-sm font-semibold text-white">{title}</p>
+              <p className="text-xs text-gray-500 mt-0.5 leading-relaxed">{body}</p>
+            </div>
+          </div>
+        ))}
+      </motion.div>
+    </main>
   );
 }
